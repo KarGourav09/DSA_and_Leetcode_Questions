@@ -20,8 +20,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-08-bit-manipulation/02 INTERVIEW PROBLEMS",
-      "program": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-08-bit-manipulation/02 INTERVIEW PROBLEMS/build/Debug/outDebug",
+      "cwd": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-12-greedy/scheduling and interval prob",
+      "program": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-12-greedy/scheduling and interval prob/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
