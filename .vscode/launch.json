@@ -20,8 +20,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-12-greedy/scheduling and interval prob",
-      "program": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-12-greedy/scheduling and interval prob/build/Debug/outDebug",
+      "cwd": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-06-linked-lists/01 1D LINKED LIST",
+      "program": "c:/Users/KIIT/OneDrive/Desktop/DSA_and_Leetcode_Questions/step-06-linked-lists/01 1D LINKED LIST/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
